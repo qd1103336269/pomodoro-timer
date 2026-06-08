@@ -1,0 +1,13 @@
+appId: com.pomodoro.timer
+productName: PomodoroTimer
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+win:
+  target:
+    - target: dir
+      arch: [x64]
+  signAndEditExecutable: false

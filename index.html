@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🍅 番茄时钟</title>
+  <style>
+    /* ===== 默认 CSS 变量（暗夜紫主题，与 useSettings.js 中 dark 主题一致） ===== */
+    :root {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --bg-tertiary: #1e2a4a;
+      --text-primary: #eee;
+      --text-secondary: #888;
+      --text-muted: #555;
+      --border: rgba(255,255,255,0.06);
+      --focus-color: #FF6B6B;
+      --short-color: #4ECDC4;
+      --long-color: #45B7D1;
+      --btn-hover: rgba(255,255,255,0.08);
+      --radius: 12px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      overflow: hidden;
+      user-select: none;
+      transition: background 0.4s ease;
+    }
+
+    /* 滚动条美化 */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 2px; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
